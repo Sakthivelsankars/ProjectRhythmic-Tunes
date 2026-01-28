@@ -1,0 +1,17 @@
+{
+  "name": "self-assist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first self-improvement AI assistant (notes + retrieval + chat).",
+  "bin": {
+    "self-assist": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node -c src/cli.js"
+  },
+  "dependencies": {
+    "minisearch": "^7.1.2"
+  }
+}
